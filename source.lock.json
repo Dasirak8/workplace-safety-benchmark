@@ -1,0 +1,15 @@
+{
+  "vintage": "CY2024 submissions through 2025-12-31",
+  "year": 2024,
+  "publisher": "U.S. Occupational Safety and Health Administration",
+  "landing_page": "https://www.osha.gov/itadata",
+  "url": "https://www.osha.gov/sites/default/files/ITA_300A_Summary_Data_2024_through_12-31-2025.zip",
+  "archive_url": "https://web.archive.org/web/20260410220919id_/https://www.osha.gov/sites/default/files/ITA_300A_Summary_Data_2024_through_12-31-2025.zip",
+  "archive_capture_utc": "2026-04-10T22:09:19Z",
+  "filename": "osha2024.zip",
+  "bytes": 25108630,
+  "sha256": "93720235225f585e61387ec4775ff8852c1638c425c22a77f2d3f6b380703818",
+  "member": "ITA_300A_Summary_Data_2024_through_12-31-2025.csv",
+  "member_bytes": 89960318,
+  "source_rows": 398620
+}

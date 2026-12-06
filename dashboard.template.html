@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workplace Safety Benchmark · 2024</title>
+<style>
+/* Monitor surface: rates first, with a common bar scale and an auditable denominator. */
+:root{color-scheme:light;--ink:#142a25;--muted:#455c53;--line:#d1dbd5;--paper:#f4f6f0;--white:#fff;--green:#287259;--ochre:#9a591d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;line-height:1.55}main{width:min(1120px,100%);margin:auto;padding:clamp(18px,4vw,48px)}header{border-top:5px solid var(--ink);padding:18px 0 22px;border-bottom:1px solid var(--line)}h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-size:clamp(30px,5vw,55px);letter-spacing:-.04em;line-height:1.05;margin:8px 0 12px}h2{font-size:1.12rem}h3{font-size:.96rem;margin-bottom:5px}small,.tag,.num,td{font-variant-numeric:tabular-nums}.tag{color:var(--green);font-size:.76rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}small{font-weight:500;color:var(--muted);margin-left:.35rem}.lede,.note{color:var(--muted);max-width:75ch}.lede{margin-top:6px}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(220px,1fr);gap:16px;margin:20px 0}.panel{background:var(--white);border:1px solid var(--line);padding:clamp(14px,2vw,24px)}.comparison{padding:10px 0;border-top:1px solid var(--line)}.comparison:first-of-type{margin-top:12px}.pair{display:grid;grid-template-columns:60px minmax(0,1fr) 38px;align-items:center;gap:8px;line-height:1.55;font-size:.82rem}.pair b{text-align:right;font-variant-numeric:tabular-nums}.track{height:10px;background:var(--paper)}.track i{display:block;height:100%;background:var(--green)}.dart .track i{background:var(--ochre)}aside p+p{margin-top:14px}aside h2{margin-bottom:9px}table{width:100%;border-collapse:collapse;font-size:.86rem;margin-top:9px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:right;white-space:nowrap}th:first-child{text-align:left;white-space:normal;padding-left:0;min-width:125px}.scroll{overflow:auto;max-width:100%}.note{font-size:.9rem}footer{padding-top:15px;color:var(--muted);font-size:.85rem}a{color:var(--green)}a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--green);outline-offset:3px}@media(max-width:700px){.grid{grid-template-columns:1fr}aside .note{max-width:none}}@media print{body{background:white}main{padding:0}header,.panel{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header>
+<p class="tag">Operations analytics / Reporting year 2024</p>
+<h1>Workplace Safety Benchmark</h1>
+<p class="lede">Reported injuries and illnesses across four industrial sectors. Compare the cases and employee-hours before using these rates to decide where to investigate.</p>
+</header>
+<div class="grid">
+<section class="panel" aria-labelledby="rate-heading"><h2 id="rate-heading">Reported cases per 200,000 employee-hours</h2>
+<p class="note">Ranked by DART rate. All bars use the same linear scale starting at zero.</p>
+%%BARS%%
+</section>
+<aside class="panel" aria-labelledby="read-heading"><h2 id="read-heading">How to read this</h2>
+<p>%%TOP_SECTOR%% recorded the highest DART rate in this comparison, at <strong>%%TOP_RATE%%</strong> per 200,000 employee-hours.</p>
+<p class="note"><strong>DART</strong> means days away, job restriction, or transfer. It is a subset of the reported nonfatal recordable cases.</p>
+<p class="note"><strong>%%SITES%%</strong> submissions passed the hours screen. Rates divide pooled cases by pooled hours, not an average of establishment rates.</p>
+<p class="note"><strong>Denominator check:</strong> Manufacturing’s DART rate was %%MFG_SHIFT%% after screening. Unusually large hour totals can hide reported cases in a pooled rate.</p>
+<p class="note">Reporting eligibility and practices differ. These results describe the submissions, not the entire workforce or any one employer.</p></aside>
+</div>
+<section class="panel" aria-labelledby="denominator-heading"><h2 id="denominator-heading">What went into the rates</h2>
+<div class="scroll" role="region" aria-label="Sector counts and hours" tabindex="0"><table>
+<thead><tr><th scope="col">Sector</th><th scope="col">Establishments</th><th scope="col">Hours</th><th scope="col">Nonfatal cases</th><th scope="col">DART cases</th><th scope="col">Nonfatal rate</th><th scope="col">DART rate</th><th scope="col">DART before screen</th></tr></thead><tbody>%%TABLE%%</tbody>
+</table></div>
+</section>
+<footer><a href="https://www.osha.gov/itadata">Source: OSHA Injury Tracking Application, Form 300A</a> · 2024 data through December 31, 2025. Excluded %%DROPPED%% zero-hour submissions reporting %%DROPPED_CASES%% nonfatal cases. Also screened out %%FLAGGED%% positive-hours submissions with zero average employees or reported hours at or above all calendar hours per reported average employee.</footer>
+</main></body></html>

@@ -1,0 +1,9 @@
+{
+  "source_rows": 398620,
+  "outside_sectors": 254210,
+  "invalid_values": 0,
+  "zero_hours": 330,
+  "zero_hours_cases": 816,
+  "included": 143100,
+  "flagged_hours_rows": 980
+}

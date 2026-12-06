@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workplace Safety Benchmark · 2024</title>
+<style>
+/* Monitor surface: rates first, with a common bar scale and an auditable denominator. */
+:root{color-scheme:light;--ink:#142a25;--muted:#455c53;--line:#d1dbd5;--paper:#f4f6f0;--white:#fff;--green:#287259;--ochre:#9a591d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Segoe UI',Arial,sans-serif;line-height:1.55}main{width:min(1120px,100%);margin:auto;padding:clamp(18px,4vw,48px)}header{border-top:5px solid var(--ink);padding:18px 0 22px;border-bottom:1px solid var(--line)}h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-size:clamp(30px,5vw,55px);letter-spacing:-.04em;line-height:1.05;margin:8px 0 12px}h2{font-size:1.12rem}h3{font-size:.96rem;margin-bottom:5px}small,.tag,.num,td{font-variant-numeric:tabular-nums}.tag{color:var(--green);font-size:.76rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}small{font-weight:500;color:var(--muted);margin-left:.35rem}.lede,.note{color:var(--muted);max-width:75ch}.lede{margin-top:6px}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(220px,1fr);gap:16px;margin:20px 0}.panel{background:var(--white);border:1px solid var(--line);padding:clamp(14px,2vw,24px)}.comparison{padding:10px 0;border-top:1px solid var(--line)}.comparison:first-of-type{margin-top:12px}.pair{display:grid;grid-template-columns:60px minmax(0,1fr) 38px;align-items:center;gap:8px;line-height:1.55;font-size:.82rem}.pair b{text-align:right;font-variant-numeric:tabular-nums}.track{height:10px;background:var(--paper)}.track i{display:block;height:100%;background:var(--green)}.dart .track i{background:var(--ochre)}aside p+p{margin-top:14px}aside h2{margin-bottom:9px}table{width:100%;border-collapse:collapse;font-size:.86rem;margin-top:9px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:right;white-space:nowrap}th:first-child{text-align:left;white-space:normal;padding-left:0;min-width:125px}.scroll{overflow:auto;max-width:100%}.note{font-size:.9rem}footer{padding-top:15px;color:var(--muted);font-size:.85rem}a{color:var(--green)}a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--green);outline-offset:3px}@media(max-width:700px){.grid{grid-template-columns:1fr}aside .note{max-width:none}}@media print{body{background:white}main{padding:0}header,.panel{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header>
+<p class="tag">Operations analytics / Reporting year 2024</p>
+<h1>Workplace Safety Benchmark</h1>
+<p class="lede">Reported injuries and illnesses across four industrial sectors. Compare the cases and employee-hours before using these rates to decide where to investigate.</p>
+</header>
+<div class="grid">
+<section class="panel" aria-labelledby="rate-heading"><h2 id="rate-heading">Reported cases per 200,000 employee-hours</h2>
+<p class="note">Ranked by DART rate. All bars use the same linear scale starting at zero.</p>
+<div class="comparison"><h3>Transportation and warehousing <small>48–49</small></h3><div class="pair"><span>Nonfatal</span><div class="track" aria-hidden="true"><i style="width:100.0000%"></i></div><b>5.54</b></div><div class="pair dart"><span>DART</span><div class="track" aria-hidden="true"><i style="width:82.3024%"></i></div><b>4.56</b></div></div><div class="comparison"><h3>Manufacturing <small>31–33</small></h3><div class="pair"><span>Nonfatal</span><div class="track" aria-hidden="true"><i style="width:48.7850%"></i></div><b>2.70</b></div><div class="pair dart"><span>DART</span><div class="track" aria-hidden="true"><i style="width:31.7390%"></i></div><b>1.76</b></div></div><div class="comparison"><h3>Construction <small>23</small></h3><div class="pair"><span>Nonfatal</span><div class="track" aria-hidden="true"><i style="width:31.2012%"></i></div><b>1.73</b></div><div class="pair dart"><span>DART</span><div class="track" aria-hidden="true"><i style="width:19.3815%"></i></div><b>1.07</b></div></div><div class="comparison"><h3>Mining, quarrying, oil and gas <small>21</small></h3><div class="pair"><span>Nonfatal</span><div class="track" aria-hidden="true"><i style="width:13.4024%"></i></div><b>0.74</b></div><div class="pair dart"><span>DART</span><div class="track" aria-hidden="true"><i style="width:7.5524%"></i></div><b>0.42</b></div></div>
+</section>
+<aside class="panel" aria-labelledby="read-heading"><h2 id="read-heading">How to read this</h2>
+<p>Transportation and warehousing recorded the highest DART rate in this comparison, at <strong>4.56</strong> per 200,000 employee-hours.</p>
+<p class="note"><strong>DART</strong> means days away, job restriction, or transfer. It is a subset of the reported nonfatal recordable cases.</p>
+<p class="note"><strong>143,100</strong> submissions passed the hours screen. Rates divide pooled cases by pooled hours, not an average of establishment rates.</p>
+<p class="note"><strong>Denominator check:</strong> Manufacturing’s DART rate was 0.036 → 1.76 after screening. Unusually large hour totals can hide reported cases in a pooled rate.</p>
+<p class="note">Reporting eligibility and practices differ. These results describe the submissions, not the entire workforce or any one employer.</p></aside>
+</div>
+<section class="panel" aria-labelledby="denominator-heading"><h2 id="denominator-heading">What went into the rates</h2>
+<div class="scroll" role="region" aria-label="Sector counts and hours" tabindex="0"><table>
+<thead><tr><th scope="col">Sector</th><th scope="col">Establishments</th><th scope="col">Hours</th><th scope="col">Nonfatal cases</th><th scope="col">DART cases</th><th scope="col">Nonfatal rate</th><th scope="col">DART rate</th><th scope="col">DART before screen</th></tr></thead><tbody><tr><th scope="row">Transportation and warehousing</th><td>42,019</td><td>9,020,829,834</td><td>249,678</td><td>205,491</td><td>5.54</td><td>4.56</td><td>2.92</td></tr><tr><th scope="row">Manufacturing</th><td>61,433</td><td>18,705,111,374</td><td>252,569</td><td>164,319</td><td>2.70</td><td>1.76</td><td>0.04</td></tr><tr><th scope="row">Construction</th><td>38,827</td><td>8,339,062,225</td><td>72,015</td><td>44,734</td><td>1.73</td><td>1.07</td><td>0.52</td></tr><tr><th scope="row">Mining, quarrying, oil and gas</th><td>821</td><td>316,215,079</td><td>1,173</td><td>661</td><td>0.74</td><td>0.42</td><td>0.39</td></tr></tbody>
+</table></div>
+</section>
+<footer><a href="https://www.osha.gov/itadata">Source: OSHA Injury Tracking Application, Form 300A</a> · 2024 data through December 31, 2025. Excluded 330 zero-hour submissions reporting 816 nonfatal cases. Also screened out 980 positive-hours submissions with zero average employees or reported hours at or above all calendar hours per reported average employee.</footer>
+</main></body></html>
